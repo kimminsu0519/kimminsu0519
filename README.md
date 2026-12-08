@@ -12,4 +12,4 @@ Solving physical field constraints and sensor noise with measurable real-time so
 
 - **NextDNA Inc.** — Field Engineer Intern *(2021.12 – 2022.09)* · Commissioned **79-unit** production AMR fleet, resolved 50 m LiDAR drift, tuned SICK nanoScan3 **20 ms** compensation
 - **Incheon National Univ.** — B.S. Information & Telecommunication Engineering *(Honors, 3.82 / 4.50)*
-- **Awards & Certs** — `2025 WCRC Silver (2nd, PM)` · `2024 Hanium Bronze` · `Engineer Information Processing` · `OPIc IM1`
+- **Awards & Certs** — `2025 WCRC 은상 (2위, PM)` · `2024 한이음 드림업 동상` · `정보처리기사` · `OPIc IM1`
