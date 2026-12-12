@@ -1,15 +1,15 @@
-Solving physical field constraints and sensor noise with measurable real-time software.
+현장에서 겪은 문제를 수치로 확인하고, 코드로 풀어보려는 로봇 S/W 개발자입니다.
 
-### Selected Projects
+### 주요 프로젝트
 
-| Project | Stack | Key Engineering Result |
+| 프로젝트 | 사용 기술 | 주요 결과 |
 | :--- | :--- | :--- |
-| **[LSM Bot](https://github.com/kimminsu0519/LSM_Bot)** *(AMR & FMS)* | `ROS 2` `C++17` `EKF` `Gazebo` | 6-axis EKF slip error **-91.6%** · C++17 **39–108x** faster · 50Hz PID docking **1.9–3.4 cm** |
-| **[LIBO](https://github.com/kimminsu0519/ros-repo-1)** *(Multimodal HRI)* | `ROS 2` `Python` `OpenCV` `LLM` | 5-Frame gesture filter · UDP 4MB **30 fps** · voice latency **-90%** *(15s → 1.5s)* |
-| **AutoSavior** *(Fire Robot)* | `ROS 2` `YOLOv8` `Hailo-8` `Docker` | YOLOv8n **mAP@50 0.926** · Hailo-8 NPU **3.8 ms/img** · Patent Pending (`10-2024-0173244`) |
+| **[LSM Bot](https://github.com/kimminsu0519/LSM_Bot)** *(AMR & FMS 관제)* | `ROS 2` `C++17` `EKF` `Gazebo` | 6축 EKF 슬립 오차 **91.6% 감소** · C++17 이식으로 **39~108배** 가속 · 50Hz PID 도킹 **1.9~3.4cm** |
+| **[LIBO](https://github.com/kimminsu0519/ros-repo-1)** *(멀티모달 HRI)* | `ROS 2` `Python` `OpenCV` `LLM` | 5-Frame 제스처 필터 · UDP 4MB 버퍼 분리 **30fps** · 음성 응답 지연 **90% 단축** *(15초 → 1.5초)* |
+| **AutoSavior** *(화재 진압 로봇)* | `ROS 2` `YOLOv8` `Hailo-8` `Docker` | YOLOv8n **mAP@50 0.926** · Hailo-8 NPU **3.8ms/img** · 특허 출원 (`10-2024-0173244`) |
 
-### Experience & Credentials
+### 경력 · 학력 · 수상
 
-- **NextDNA Inc.** — Field Engineer Intern *(2021.12 – 2022.09)* · Commissioned **79-unit** production AMR fleet, resolved 50 m LiDAR drift, tuned SICK nanoScan3 **20 ms** compensation
-- **Incheon National Univ.** — B.S. Information & Telecommunication Engineering *(Honors, 3.82 / 4.50)*
-- **Awards & Certs** — `2025 WCRC 은상 (2위, PM)` · `2024 한이음 드림업 동상` · `정보처리기사` · `OPIc IM1`
+- **(주)넥스트디앤에이** — 필드 엔지니어 인턴 *(2021.12 ~ 2022.09)* · 양산 AMR **79대** 현장 셋업, 50m 구간 LiDAR 위치 이탈 정상화, SICK nanoScan3 **20ms** 지연 보정
+- **인천대학교** — 정보통신공학과 졸업 *(우등, 3.82 / 4.50)*
+- **수상 · 자격** — `2025 WCRC 은상 (2위, PM)` · `2024 한이음 드림업 동상` · `정보처리기사` · `OPIc IM1`
